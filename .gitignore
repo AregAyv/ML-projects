@@ -1,0 +1,33 @@
+node_modules/
+dist/
+build/
+.env
+venv/
+.DS_Store
+.pth
+.pt
+data/
+Classwork/bert-fine-tuned/
+Classwork/catboost_info/
+Classwork/Chess-1/
+Classwork/Chess-2/
+Classwork/CHESS-3/
+Classwork/data/
+Classwork/License-Plate-Recognition-13/
+Classwork/runs/
+data/caltech101/
+
+
+# Datasets
+Classwork/data/
+data/
+*.zip
+
+# Model weights/checkpoints
+*.pt
+*.pth
+Classwork/runs/
+Classwork/best_fashion_model.pth
+
+# Cache files
+*.cache
